@@ -1,0 +1,119 @@
+  body {
+            font-family: 'Segoe UI', sans-serif;
+            background-image: url(DS220100-4328-00-main-img-10_jpg.webp);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 { color: #333; }
+        .input-box {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 90%;
+            max-width: 400px;
+            margin-bottom: 20px;
+        }
+        input, button {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #0078d7;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover { background: #005fa3; }
+        #gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            width: 90%;
+            max-width: 600px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+            padding: 5px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .username {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #555;
+            font-weight: 500;
+        }
+        .delete-btn {
+            position: absolute;
+            top: 5px;
+            right: 8px;
+            background: #ff4d4d;
+            border: none;
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            font-size: 18px;
+            line-height: 22px;
+            cursor: pointer;
+        }
+        #msg {
+            position: fixed;
+            top: 10px;
+            background: #0078d7;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 6px;
+            display: none;
+            z-index: 999;
+        }
+        #addBtn:hover{
+            transform: scale(1.1);
+            border: solid rgb(0, 47, 255);
+            box-shadow: 0 0 40px rgb(132, 160, 255);
+            background-color: rgb(119, 228, 255);
+        }
+        #logoutBtn:hover{
+            transform: scale(1.1);
+            border: solid rgb(26, 26, 26);
+            box-shadow: 0 0 40px rgb(132, 160, 255);
+            background-color: rgb(117, 117, 117);
+        }
+        #imageUpload{
+            background-color: chartreuse;
+        }
+        #imageUpload:hover{
+            transform: scale(1.1);
+            border-radius: 20px;
+            border: solid seagreen;
+            box-shadow: 0 0 40px palegreen;
+            background-color: aqua;
+        }
+        #linkInput{
+            background-color: #ffa2a2;
+        }
+        #linkInput:hover{
+            transform: scale(1.1);
+            border-radius: 20px;
+            border: solid rgb(255, 0, 0);
+            box-shadow: 0 0 40px rgb(255, 106, 106);
+            background-color: rgb(255, 200, 200);
+        }
